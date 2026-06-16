@@ -1,0 +1,27 @@
+{
+  "name": "Gelgel Beles General Hospital Preliminary Portfolio",
+  "short_name": "GBGH Portfolio",
+  "description": "Preliminary institutional and business-feasibility portfolio for Gelgel Beles General Hospital in Gelgelbeles, Ethiopia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f0df",
+  "theme_color": "#071827",
+  "lang": "en-GB",
+  "categories": ["business", "medical", "education"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

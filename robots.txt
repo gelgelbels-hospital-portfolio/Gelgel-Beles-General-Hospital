@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peacelovewow4all-dot.github.io/gbgh-hospital-portfolio/sitemap.xml
